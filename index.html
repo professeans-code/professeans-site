@@ -402,6 +402,15 @@
       }
       .visitor-globe iframe, .visitor-globe canvas, .visitor-globe img { max-width: 100%; }
       .visitor-globe a { color: var(--gold-hi); }
+      /* shout-out board under the visitor globe — messages stay hidden
+         until Sean approves them by email (FeedPulse moderation) */
+      .shoutouts {
+        margin-top: 28px; padding-top: 26px;
+        border-top: 1px solid var(--line-soft);
+      }
+      .shoutouts-title { text-align: center; margin-bottom: 18px; }
+      .shoutouts-board { max-width: 760px; margin: 0 auto; }
+      .shoutouts-board iframe, .shoutouts-board > div { max-width: 100%; }
 
       .bandcamp-row {
         display: flex; align-items: center; gap: 12px;
@@ -1192,7 +1201,7 @@
             </div>
 
             <!-- One really small dropdown box on the bottom edge of the
-                 banner. It holds the site links: Foundaysean, Portfolio,
+                 banner. It holds the site links: Foundaysean, MY STORY, Portfolio,
                  Royal-T, Fragments of Change Radio, Plan It Earth Podcast and Events. -->
             <nav class="links-drop" aria-label="Professeans links">
               <button class="links-drop-btn" id="links-drop-btn" type="button"
@@ -1202,6 +1211,7 @@
               </button>
               <div class="links-drop-menu" id="links-drop-menu" hidden>
                 <a href="#/foundaysean">Foundaysean</a>
+                <a href="#/my-story">MY STORY</a>
                 <a href="#/portfolio">Portfolio</a>
                 <a href="https://royal-t.bigcartel.com" target="_blank" rel="noopener">Royal-T</a>
                 <a href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener">Fragments of Change Radio</a>
@@ -1251,6 +1261,12 @@
             <!-- Live visitor tracker — world map widget · by FeedPulse · Guide: feed-pulse.com/free-visitor-globe-widget -->
             <script async src="https://feed-pulse.com/api/embed/visitor-globe.js?site_id=6ab6cc99-560d-4723-8c64-5067a3b8771e&map=globe&sz=md&theme=sky&speed=normal"></script>
             <noscript><a href="https://feed-pulse.com/free-visitor-globe-widget" target="_blank" rel="noopener">Live visitor globe · FeedPulse</a></noscript>
+          </div>
+          <div class="shoutouts">
+            <h2 class="box-title shoutouts-title">SHOUT-OUTS</h2>
+            <div class="shoutouts-board">
+              <script async src="https://feed-pulse.com/api/embed/threads.js?theme=obsidian&accent=amber&mode=dark&reactions=1&realtime=1&threading=1&markdown=1&mod_email=professeans%40gmail.com&ph=Leave+a+shout-out%E2%80%A6+%28anonymous%2C+no+signup%29"></script>
+            </div>
           </div>
         </section>
 
@@ -1392,18 +1408,15 @@
       </div>
     </section>
 
-    <!-- ================= THE PORTFOLIO PAGE (in-page view) =================
-         Portfolio and Foundayseans: all of his foundational
-         promotion substance in one place — the Daily Planet interview,
-         the Resume, Public Relations, Flickr, YouTube, Bandcamp, Beats
-         and Plan It Earth photo link boxes, ROYAL-T ARMOR, then
-         Experience Topics and Clients. -->
-    <section class="topic-view foundaysean-view" data-topic="portfolio" hidden aria-label="Portfolio — Portfolio and Foundayseans">
+    <!-- ================= THE MY STORY PAGE (in-page view) =================
+         Its own door in the Menu, clean black-and-gold. The Daily Planet
+         interview is the first story piece; more story parts can be
+         added below it later. -->
+    <section class="topic-view foundaysean-view" data-topic="my-story" hidden aria-label="MY STORY — From Sidewalks to Art Studios">
       <div class="topic-vignette" aria-hidden="true"></div>
       <div class="topic-page foundaysean-page">
         <div class="links-head">
-          <p class="links-kicker">Portfolio</p>
-          <h2 class="links-title">Portfolio and <span class="gold">Foundayseans</span></h2>
+          <h2 class="links-title">MY <span class="gold">STORY</span></h2>
         </div>
 
         <a class="foundaysean-panel daily-planet" href="https://www.berkeleydailyplanet.com/issue/2010-05-18/article/35352" target="_blank" rel="noopener"
@@ -1417,6 +1430,25 @@
             <span class="foundaysean-cta">Read the Interview &rarr;</span>
           </span>
         </a>
+
+        <div class="page-doors">
+          <button class="back-btn" type="button" style="margin-top: 0;">&larr; Back to Professeans</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THE PORTFOLIO PAGE (in-page view) =================
+         Portfolio and Foundayseans: all of his foundational
+         promotion substance in one place — the Resume, Public Relations,
+         Flickr, YouTube, Bandcamp, Beats and Plan It Earth photo link
+         boxes, ROYAL-T ARMOR, then Experience Topics and Clients. -->
+    <section class="topic-view foundaysean-view" data-topic="portfolio" hidden aria-label="Portfolio — Portfolio and Foundayseans">
+      <div class="topic-vignette" aria-hidden="true"></div>
+      <div class="topic-page foundaysean-page">
+        <div class="links-head">
+          <p class="links-kicker">Portfolio</p>
+          <h2 class="links-title">Portfolio and <span class="gold">Foundayseans</span></h2>
+        </div>
 
         <div class="foundaysean-boxes">
           <a class="foundaysean-box" href="https://www.linkedin.com/in/professeans" target="_blank" rel="noopener"
