@@ -210,7 +210,7 @@
       .panel-link:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
 
       /* ---------- one small dropdown box for the links ----------
-         Compact by design: it holds the site links — Foundaysean, Links and Events. It sits on the bottom
+         Compact by design: it holds the site links — Foundaysean, Portfolio, Royal-T, Fragments of Change Radio and Events. It sits on the bottom
          edge of the Professeans banner — mostly in the gap below the
          banner so the banner artwork and its tagline stay readable —
          never a full-width bar. */
@@ -243,7 +243,7 @@
       .links-drop-menu {
         position: absolute; top: calc(100% + 6px); left: 50%;
         transform: translateX(-50%);
-        width: 200px; max-width: calc(100vw - 40px);
+        width: 272px; max-width: calc(100vw - 40px);
         padding: 6px;
         border: 1px solid var(--line);
         outline: 1px solid rgba(217, 164, 65, 0.22);
@@ -996,7 +996,7 @@
         font-size: clamp(21px, 3.8vw, 28px);
         letter-spacing: 0.06em; text-wrap: balance;
       }
-      /* RADIO box: black-and-gold play disc, no photo — the playlist is the art */
+      /* FRAGMENTS OF CHANGE RADIO box: black-and-gold play disc, no photo — the playlist is the art */
       .radio-art {
         display: flex; align-items: center; justify-content: center;
         aspect-ratio: 16 / 10;
@@ -1040,7 +1040,7 @@
         color: var(--cream);
       }
       .foundaysean-back { text-align: center; }
-      /* Doors between Foundaysean and Links */
+      /* Doors between Foundaysean and Portfolio */
       .page-doors {
         display: flex; flex-wrap: wrap; gap: 14px;
         justify-content: center; margin-top: 36px;
@@ -1064,7 +1064,7 @@
         box-shadow: none;
       }
       .door-btn--ghost:hover { background: rgba(217, 164, 65, 0.14); color: var(--cream); }
-      /* The Links page head */
+      /* The Portfolio page head */
       .links-head { max-width: 760px; margin: 0 auto; text-align: center; }
       .links-kicker {
         font-family: "Oswald", sans-serif; font-weight: 600;
@@ -1192,7 +1192,8 @@
             </div>
 
             <!-- One really small dropdown box on the bottom edge of the
-                 banner. It holds the site links: Foundaysean, Links and Events. -->
+                 banner. It holds the site links: Foundaysean, Portfolio,
+                 Royal-T, Fragments of Change Radio and Events. -->
             <nav class="links-drop" aria-label="Professeans links">
               <button class="links-drop-btn" id="links-drop-btn" type="button"
                 aria-expanded="false" aria-haspopup="true" aria-controls="links-drop-menu">
@@ -1201,7 +1202,9 @@
               </button>
               <div class="links-drop-menu" id="links-drop-menu" hidden>
                 <a href="#/foundaysean">Foundaysean</a>
-                <a href="#/links">Links</a>
+                <a href="#/portfolio">Portfolio</a>
+                <a href="https://royal-t.bigcartel.com" target="_blank" rel="noopener">Royal-T</a>
+                <a href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener">Fragments of Change Radio</a>
                 <a href="#/events">Events</a>
               </div>
             </nav>
@@ -1361,7 +1364,7 @@
     <!-- ================= THE FOUNDAYSEAN PAGE (in-page view) =================
          Wood grain background, simplified and sharp for investors and
          public relations: the family photo and Sean's opening wording
-         in his exact words, a door to the Links page, then the
+         in his exact words, a door to the Portfolio page, then the
          campaign line. -->
     <section class="topic-view foundaysean-view" data-topic="foundaysean" hidden aria-label="The Foundaysean — 34 years of holding on to a dream">
       <div class="topic-vignette" aria-hidden="true"></div>
@@ -1376,7 +1379,7 @@
         </div>
 
         <div class="page-doors">
-          <a class="door-btn" href="#/links">Explore the Links &rarr;</a>
+          <a class="door-btn" href="#/portfolio">Explore the Portfolio &rarr;</a>
           <a class="door-btn door-btn--ghost" href="#/events">Events &rarr;</a>
         </div>
 
@@ -1388,17 +1391,17 @@
       </div>
     </section>
 
-    <!-- ================= THE LINKS PAGE (in-page view) =================
+    <!-- ================= THE PORTFOLIO PAGE (in-page view) =================
          Portfolio and Foundayseans: all of his foundational
          promotion substance in one place — the Daily Planet interview,
          the Resume, Public Relations, Flickr, YouTube, Bandcamp, Beats
          and Plan It Earth photo link boxes, ROYAL-T ARMOR, then
          Experience Topics and Clients. -->
-    <section class="topic-view foundaysean-view" data-topic="links" hidden aria-label="Links — Portfolio and Foundayseans">
+    <section class="topic-view foundaysean-view" data-topic="portfolio" hidden aria-label="Portfolio — Portfolio and Foundayseans">
       <div class="topic-vignette" aria-hidden="true"></div>
       <div class="topic-page foundaysean-page">
         <div class="links-head">
-          <p class="links-kicker">Links</p>
+          <p class="links-kicker">Portfolio</p>
           <h2 class="links-title">Portfolio and <span class="gold">Foundayseans</span></h2>
         </div>
 
@@ -1512,7 +1515,7 @@
           </a>
 
           <a class="foundaysean-box" href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener"
-            aria-label="RADIO — chronological albums and songs from when Christ-inspired hip hop started till now, a celebration of almost 50 years (opens the YouTube playlist)">
+            aria-label="FRAGMENTS OF CHANGE RADIO — chronological albums and songs from when Christ-inspired hip hop started till now, a celebration of almost 50 years (opens the YouTube playlist)">
             <span class="radio-art" aria-hidden="true">
               <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="100" cy="100" r="92" stroke="#8a6420" stroke-width="2"/>
@@ -1524,7 +1527,7 @@
               </svg>
             </span>
             <span class="foundaysean-box-copy" style="display:block;">
-              <span class="foundaysean-box-title" style="display:block;">RADIO</span>
+              <span class="foundaysean-box-title foundaysean-box-title--long" style="display:block;">FRAGMENTS OF CHANGE RADIO</span>
               <span class="foundaysean-box-line radio-box-line" style="display:block;">Chronological albums and songs from when Christ-inspired hip hop started till now</span>
               <span class="foundaysean-box-line radio-box-line" style="display:block;">A celebration of almost 50 years &rarr;</span>
             </span>
@@ -1570,7 +1573,7 @@
 
     <!-- ================= THE EVENTS PAGE (in-page view) =================
          Its own page, reached from the Menu and the Foundaysean door —
-         not on the Links page. Sean's Setting the Stage poster leads the
+         not on the Portfolio page. Sean's Setting the Stage poster leads the
          page. First event: #BeatCypherOak XXXII. -->
     <section class="topic-view foundaysean-view" data-topic="events" hidden aria-label="Events — #BeatCypherOak XXXII, Saturday December 12 in Oakland">
       <div class="topic-vignette" aria-hidden="true"></div>
@@ -2015,6 +2018,7 @@
         }
         function routeFromHash() {
           var slug = window.location.hash.replace(/^#\/?/, "");
+          if (slug === "links") { slug = "portfolio"; }
           if (topicViews[slug]) { showTopic(slug); }
           else if (currentTopic) { showHome(); }
         }
@@ -2075,7 +2079,7 @@
           }
         }
 
-        // The one small dropdown box holds the site links: Foundaysean, Links and Events. Tap Menu to open or close
+        // The one small dropdown box holds the site links: Foundaysean, Portfolio, Royal-T, Fragments of Change Radio and Events. Tap Menu to open or close
         // it, tap elsewhere (or press Escape) to close it. Tapping a link
         // plays the move sound; the hash change opens that page.
         var linksDropBtn = document.getElementById("links-drop-btn");
