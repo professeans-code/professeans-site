@@ -75,7 +75,10 @@
 
       /* ---------- spread-apart header sections: banner, tiles, quote,
          dropdown and player each stand on their own with breathing room ---------- */
-      header.hero { padding: 26px 0 0; }
+      /* The header carries its own stacking level so the open Menu
+         dropdown paints over the sections below it (the gold world map
+         is positioned and would otherwise cover the menu's last links). */
+      header.hero { position: relative; z-index: 30; padding: 26px 0 0; }
       .spaced-sections {
         display: flex; flex-direction: column;
         gap: 30px;
@@ -244,6 +247,17 @@
         position: absolute; top: calc(100% + 6px); left: 50%;
         transform: translateX(-50%);
         width: 272px; max-width: calc(100vw - 40px);
+        /* Never run past the bottom of the phone screen: cap the height
+           to the space below the banner and scroll inside the menu, so
+           every link stays reachable however short the viewport is. */
+        max-height: calc(100vh - 196px);
+        max-height: min(70dvh, calc(100dvh - 196px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-y;
+        scrollbar-width: thin;
+        scrollbar-color: var(--gold-deep) transparent;
         padding: 6px;
         border: 1px solid var(--line);
         outline: 1px solid rgba(217, 164, 65, 0.22);
@@ -1248,9 +1262,10 @@
             </div>
 
             <!-- One really small dropdown box on the bottom edge of the
-                 banner. It holds the site links: Foundaysean, MY STORY, Portfolio,
-                 Royal-T, Fragments of Change Radio, Plan It Earth Podcast, Events
-                 and NEWS AND UPDATES. -->
+                 banner. It holds the site links: Foundaysean, NEWS AND UPDATES,
+                 MY STORY, Portfolio, Royal-T, Fragments of Change Radio,
+                 Plan It Earth Podcast and Events. The menu caps its height
+                 and scrolls internally so no link is cut off on a phone. -->
             <nav class="links-drop" aria-label="Professeans links">
               <button class="links-drop-btn" id="links-drop-btn" type="button"
                 aria-expanded="false" aria-haspopup="true" aria-controls="links-drop-menu">
@@ -1259,13 +1274,13 @@
               </button>
               <div class="links-drop-menu" id="links-drop-menu" hidden>
                 <a href="#/foundaysean">Foundaysean</a>
+                <a href="#/news-and-updates">NEWS AND UPDATES</a>
                 <a href="#/my-story">MY STORY</a>
                 <a href="#/portfolio">Portfolio</a>
                 <a href="https://royal-t.bigcartel.com" target="_blank" rel="noopener">Royal-T</a>
                 <a href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener">Fragments of Change Radio</a>
                 <a href="#/plan-it-earth-podcast">Plan It Earth Podcast</a>
                 <a href="#/events">Events</a>
-                <a href="#/news-and-updates">NEWS AND UPDATES</a>
               </div>
             </nav>
           </div>
