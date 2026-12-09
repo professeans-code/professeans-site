@@ -996,6 +996,20 @@
         font-size: clamp(21px, 3.8vw, 28px);
         letter-spacing: 0.06em; text-wrap: balance;
       }
+      /* RADIO box: black-and-gold play disc, no photo — the playlist is the art */
+      .radio-art {
+        display: flex; align-items: center; justify-content: center;
+        aspect-ratio: 16 / 10;
+        background:
+          radial-gradient(circle at 50% 50%, rgba(217, 164, 65, 0.2), transparent 58%),
+          linear-gradient(180deg, #171106, #050403);
+        border: 1px solid var(--line);
+      }
+      .radio-art svg { width: min(46%, 190px); height: auto; display: block; }
+      .radio-box-line {
+        font-size: 13px; letter-spacing: 0.1em; line-height: 1.65;
+        text-wrap: balance;
+      }
       /* Experience / Clients lists */
       .foundaysean-list {
         list-style: none; margin: 0; padding: 0;
@@ -1494,6 +1508,25 @@
               <span class="foundaysean-box-title" style="display:block;">ROYAL-T</span>
               <span class="foundaysean-box-line" style="display:block;">ARMOR &mdash; SURVIVE ALL FATIGUE</span>
               <span class="foundaysean-box-line" style="display:block;">Visit the store &rarr;</span>
+            </span>
+          </a>
+
+          <a class="foundaysean-box" href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener"
+            aria-label="RADIO — chronological albums and songs from when Christ-inspired hip hop started till now, a celebration of almost 50 years (opens the YouTube playlist)">
+            <span class="radio-art" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="92" stroke="#8a6420" stroke-width="2"/>
+                <circle cx="100" cy="100" r="78" stroke="#d9a441" stroke-width="1.5" stroke-dasharray="3 7"/>
+                <circle cx="100" cy="100" r="52" fill="#171106" stroke="#f2c65e" stroke-width="2.5"/>
+                <path d="M88 76 L128 100 L88 124 Z" fill="#f2c65e"/>
+                <path d="M38 68 A44 44 0 0 0 38 132" stroke="#d9a441" stroke-width="4" stroke-linecap="round"/>
+                <path d="M162 68 A44 44 0 0 1 162 132" stroke="#d9a441" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="foundaysean-box-copy" style="display:block;">
+              <span class="foundaysean-box-title" style="display:block;">RADIO</span>
+              <span class="foundaysean-box-line radio-box-line" style="display:block;">Chronological albums and songs from when Christ-inspired hip hop started till now</span>
+              <span class="foundaysean-box-line radio-box-line" style="display:block;">A celebration of almost 50 years &rarr;</span>
             </span>
           </a>
         </div>
