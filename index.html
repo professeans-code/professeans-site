@@ -1147,6 +1147,21 @@
       }
       .story-figure--doc { max-width: 640px; }
       .story-figure + .story-figure { margin-top: 26px; }
+      /* News updates: dated entries, black-and-gold panels */
+      .news-update { text-align: left; }
+      .news-item { padding-top: 26px; margin-top: 26px; border-top: 1px solid var(--line-soft); }
+      .news-item:first-of-type { padding-top: 6px; margin-top: 0; border-top: 0; }
+      .news-item-title {
+        font-family: "Anton", "Oswald", sans-serif; font-weight: 400;
+        font-size: clamp(24px, 4.8vw, 34px); line-height: 1.18;
+        letter-spacing: 0.03em; text-transform: uppercase;
+        color: var(--cream); margin: 0;
+      }
+      .news-item-title .gold { color: var(--gold); }
+      .news-copy { font-size: 15.5px; line-height: 1.72; color: var(--body); margin: 12px 0 0; }
+      .news-copy .gold { color: var(--gold-hi); font-weight: 600; }
+      .news-copy a { color: var(--gold-hi); }
+      .news-copy a:hover { color: var(--cream); }
       @media (max-width: 720px) {
         .foundaysean-page { padding-top: 26px; }
         .daily-planet { grid-template-columns: 1fr; }
@@ -1234,7 +1249,8 @@
 
             <!-- One really small dropdown box on the bottom edge of the
                  banner. It holds the site links: Foundaysean, MY STORY, Portfolio,
-                 Royal-T, Fragments of Change Radio, Plan It Earth Podcast and Events. -->
+                 Royal-T, Fragments of Change Radio, Plan It Earth Podcast, Events
+                 and NEWS AND UPDATES. -->
             <nav class="links-drop" aria-label="Professeans links">
               <button class="links-drop-btn" id="links-drop-btn" type="button"
                 aria-expanded="false" aria-haspopup="true" aria-controls="links-drop-menu">
@@ -1249,6 +1265,7 @@
                 <a href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener">Fragments of Change Radio</a>
                 <a href="#/plan-it-earth-podcast">Plan It Earth Podcast</a>
                 <a href="#/events">Events</a>
+                <a href="#/news-and-updates">NEWS AND UPDATES</a>
               </div>
             </nav>
           </div>
@@ -1763,6 +1780,42 @@
 
         <div class="page-doors">
           <a class="door-btn door-btn--ghost" href="#/foundaysean">&larr; The Foundaysean</a>
+          <button class="back-btn" type="button" style="margin-top: 0;">&larr; Back to Professeans</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEWS AND UPDATES PAGE (in-page view) =================
+         Its own door in the Menu. Dated updates, newest first,
+         black-and-gold like the rest of the site. -->
+    <section class="topic-view foundaysean-view" data-topic="news-and-updates" hidden aria-label="NEWS AND UPDATES — Professeans news updates">
+      <div class="topic-vignette" aria-hidden="true"></div>
+      <div class="topic-page foundaysean-page">
+        <div class="links-head">
+          <p class="links-kicker">Professeans</p>
+          <h2 class="links-title">NEWS <span class="gold">AND UPDATES</span></h2>
+        </div>
+
+        <article class="foundaysean-panel news-update" aria-label="News update, December 9, 2026">
+          <p class="story-date">December 9, 2026</p>
+
+          <div class="news-item">
+            <h3 class="news-item-title">Saturday: #BeatCypherOak <span class="gold">XXXII</span></h3>
+            <p class="news-copy">This <span class="gold">Saturday, December 12, 8 PM&ndash;2 AM</span> at <span class="gold">Golden Ratio in Oakland</span> &mdash; #BeatCypherOak XXXII, the Today&rsquo;s Future Sound year-end fundraiser. Beat set battle and open beat cypher. <a href="#/events">See the Events page for details &rarr;</a></p>
+          </div>
+
+          <div class="news-item">
+            <h3 class="news-item-title">Professeans.org <span class="gold">Is Live</span></h3>
+            <p class="news-copy">The site is live and growing: <a href="#/portfolio">Portfolio</a>, the <a href="https://royal-t.bigcartel.com" target="_blank" rel="noopener">Royal-T store</a>, <a href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener">Fragments of Change Radio</a>, <a href="#/plan-it-earth-podcast">Plan It Earth Podcast</a> coming soon, <a href="#/my-story">My Story</a>, the visitor globe, and the shout-outs board.</p>
+          </div>
+
+          <div class="news-item">
+            <h3 class="news-item-title">Ohlone College &mdash; <span class="gold">Registered</span></h3>
+            <p class="news-copy">Registered and <span class="gold">paid in full</span> for <span class="gold">COMM-C1000 Intro to Public Speaking</span> at Ohlone College, Spring 2027.</p>
+          </div>
+        </article>
+
+        <div class="page-doors">
           <button class="back-btn" type="button" style="margin-top: 0;">&larr; Back to Professeans</button>
         </div>
       </div>
