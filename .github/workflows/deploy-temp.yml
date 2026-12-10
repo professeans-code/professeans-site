@@ -1,0 +1,28 @@
+name: deploy-temp
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-temp.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch staged index and commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: deploy-temp-gallery-20261210-0912
+        run: |
+          set -euo pipefail
+          api=$(gh release view "$TAG" --json assets --jq '.assets[] | select(.name=="index.html") | .apiUrl')
+          curl -sL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/octet-stream" "$api" -o index.html.new
+          test "$(stat -c%s index.html.new)" = "43061907"
+          mv index.html.new index.html
+          rm .github/workflows/deploy-temp.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html .github/workflows/deploy-temp.yml
+          git commit -m "Photo Gallery page"
+          git push
