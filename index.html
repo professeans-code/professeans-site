@@ -416,6 +416,16 @@
       }
       .visitor-globe iframe, .visitor-globe canvas, .visitor-globe img { max-width: 100%; }
       .visitor-globe a { color: var(--gold-hi); }
+      /* live traffic feed (FeedPulse) under the visitor globe —
+         black/gold, visitor country flags */
+      .visitor-feed {
+        margin-top: 20px;
+        display: flex; justify-content: center;
+        max-width: 100%; overflow: hidden;
+        text-align: center;
+      }
+      .visitor-feed iframe, .visitor-feed > div { max-width: 100% !important; }
+      .visitor-feed a { color: var(--gold-hi); }
       /* shout-out board under the visitor globe — messages stay hidden
          until Sean approves them by email (FeedPulse moderation) */
       .shoutouts {
@@ -1325,6 +1335,10 @@
             <!-- Live visitor tracker — world map widget · by FeedPulse · Guide: feed-pulse.com/free-visitor-globe-widget -->
             <script async src="https://feed-pulse.com/api/embed/visitor-globe.js?site_id=6ab6cc99-560d-4723-8c64-5067a3b8771e&map=globe&sz=md&theme=sky&speed=normal"></script>
             <noscript><a href="https://feed-pulse.com/free-visitor-globe-widget" target="_blank" rel="noopener">Live visitor globe · FeedPulse</a></noscript>
+          </div>
+          <div class="visitor-feed" aria-label="Live visitor traffic feed">
+            <!-- Live traffic feed — visitor countries · by FeedPulse -->
+            <script async src="https://feed-pulse.com/api/embed/traffic-feed.js?site_id=6ab6cc99-560d-4723-8c64-5067a3b8771e&w=320&bc=000000&tc=D4AF37&brd=D4AF37&hb=000000&hf=D4AF37&lnk=FFD700&font=IBM+Plex+Sans&rows=10&poll=3000&lang=en&bstyle=minimal&v=15"></script>
           </div>
           <div class="shoutouts">
             <h2 class="box-title shoutouts-title">SHOUT-OUTS</h2>
