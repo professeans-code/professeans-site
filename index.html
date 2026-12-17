@@ -222,7 +222,7 @@
       .panel-link:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
 
       /* ---------- one small dropdown box for the links ----------
-         Compact by design: it holds the site links — Foundaysean, Portfolio, Photo Gallery, Royal-T, Fragments of Change Radio, Plan It Earth Podcast and Events. It sits on the bottom
+         Compact by design: it holds the site links in Sean's order — Foundation, My Story, Resume, Portfolio, Speaking, Podcast, News and Updates, Radio, Tell-A-Vision, Events, Contact. It sits on the bottom
          edge of the Professeans banner — mostly in the gap below the
          banner so the banner artwork and its tagline stay readable —
          never a full-width bar. */
@@ -283,7 +283,7 @@
       }
       .links-drop-menu a:hover { background: rgba(217, 164, 65, 0.13); color: var(--cream); }
       .links-drop-menu a:focus-visible { outline: 2px solid var(--cream); outline-offset: -2px; }
-      /* SPEAKING leads the menu — the most important link, solid gold */
+      /* SPEAKING stands out in the menu — solid gold */
       .links-drop-menu a.menu-primary {
         background: linear-gradient(180deg, var(--gold-hi), var(--gold));
         border: 1px solid var(--gold-deep);
@@ -1511,7 +1511,7 @@
         var topics = ["speaking", "foundaysean", "my-story", "portfolio",
           "plan-it-earth-podcast", "events", "news-and-updates", "health",
           "family", "walk-with-christ", "business", "artistry", "athlete",
-          "gallery", "pitch-deck", "store", "radio", "podcast", "contact",
+          "gallery", "pitch-deck", "store", "radio", "podcast", "tell-a-vision", "contact",
           "links", "speak", "photo-gallery"];
         if (topics.indexOf(slug) !== -1) { intro.hidden = true; }
         else { document.body.classList.add("tri-une-open"); }
@@ -1546,10 +1546,12 @@
             </div>
 
             <!-- One really small dropdown box on the bottom edge of the
-                 banner. SPEAKING leads the menu as the most important
-                 link, above Foundaysean, NEWS AND UPDATES, MY STORY,
-                 Portfolio, Photo Gallery, Royal-T, Fragments of Change Radio,
-                 Plan It Earth Podcast and Events. The menu caps its height
+                 banner. Sean's staying-on-track order, exactly:
+                 1 Foundation (the Foundaysean page), 2 My Story,
+                 3 Resume (LinkedIn), 4 Portfolio, 5 Speaking,
+                 6 Podcast (Plan It Earth Podcast), 7 News and Updates,
+                 8 Radio (Fragments of Change Radio), 9 Tell-A-Vision,
+                 10 Events, 11 Contact. The menu caps its height
                  and scrolls internally so no link is cut off on a phone. -->
             <nav class="links-drop" aria-label="Professeans links">
               <button class="links-drop-btn" id="links-drop-btn" type="button"
@@ -1558,15 +1560,15 @@
                 <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
               </button>
               <div class="links-drop-menu" id="links-drop-menu" hidden>
-                <a class="menu-primary" href="#/speaking">SPEAKING</a>
-                <a href="#/foundaysean">Foundaysean</a>
-                <a href="#/news-and-updates">NEWS AND UPDATES</a>
-                <a href="#/my-story">MY STORY</a>
+                <a href="#/foundaysean">Foundation</a>
+                <a href="#/my-story">My Story</a>
+                <a href="https://www.linkedin.com/in/professeans" target="_blank" rel="noopener" aria-label="Resume — Sean Chapin on LinkedIn (opens LinkedIn)">Resume</a>
                 <a href="#/portfolio">Portfolio</a>
-                <a href="#/gallery">Photo Gallery</a>
-                <a href="https://royal-t.bigcartel.com" target="_blank" rel="noopener">Royal-T</a>
-                <a href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener">Fragments of Change Radio</a>
-                <a href="#/plan-it-earth-podcast">Plan It Earth Podcast</a>
+                <a class="menu-primary" href="#/speaking">Speaking</a>
+                <a href="#/plan-it-earth-podcast">Podcast</a>
+                <a href="#/news-and-updates">News and Updates</a>
+                <a href="https://youtube.com/playlist?list=PLR0xXtYaeg-4&amp;si=6zbQLcna73ZDH4x_" target="_blank" rel="noopener" aria-label="Radio — Fragments of Change Radio playlist (opens YouTube)">Radio</a>
+                <a href="#/tell-a-vision">Tell-A-Vision</a>
                 <a href="#/events">Events</a>
                 <a href="#/contact">Contact</a>
               </div>
@@ -1677,7 +1679,7 @@
 
 
     <!-- ================= THE SPEAKING PAGE (in-page view) =================
-         The most important link in the Menu, above Foundaysean.
+         Speaking's own page, reached from the Menu and the desk box.
          Black and gold, Sean's Problems to Souluseans artwork leading
          (cropped clean from the supplied image), speaking topics and
          experience, and Calendly booking. -->
@@ -2569,6 +2571,28 @@
       </div>
     </section>
 
+    <section class="topic-view" data-topic="tell-a-vision" hidden aria-label="Tell-A-Vision — coming soon">
+      <div class="fog fog-a" aria-hidden="true"></div>
+      <div class="fog fog-b" aria-hidden="true"></div>
+      <div class="fog fog-c" aria-hidden="true"></div>
+      <div class="topic-vignette" aria-hidden="true"></div>
+      <div class="topic-page">
+        <p class="topic-kicker">Professeans</p>
+        <h2 class="topic-name">Tell-A-Vision</h2>
+        <p class="extra-lede">The Fragments of Change Tell-A-Vision talk show.</p>
+        <p class="coming-soon">Coming Soon</p>
+        <div class="coming-rule" aria-hidden="true"><span class="rule-line"></span><span class="rule-dot"></span><span class="rule-line"></span></div>
+        <button class="back-btn" type="button">&larr; Back to Professeans</button>
+        <div class="sound-row">
+          <button class="sound-toggle" type="button" aria-pressed="true" aria-label="Turn movement sounds off">
+            <svg class="icon-snd-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.2 6a9 9 0 0 1 0 12"/></svg>
+            <svg class="icon-snd-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M16 9l6 6M22 9l-6 6"/></svg>
+            <span class="sound-toggle-label">Sound on</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= CONTACT (in-page view) =================
          Last link in the Menu. Sean's Professeans contact card alone,
          centered and full-width on a phone — the email and phone are
@@ -2795,7 +2819,7 @@
           }
         }
 
-        // The one small dropdown box holds the site links: Foundaysean, Portfolio, Photo Gallery, Royal-T, Fragments of Change Radio, Plan It Earth Podcast and Events. Tap Menu to open or close
+        // The one small dropdown box holds the site links in Sean's order: Foundation, My Story, Resume, Portfolio, Speaking, Podcast, News and Updates, Radio, Tell-A-Vision, Events, Contact. Tap Menu to open or close
         // it, tap elsewhere (or press Escape) to close it. Tapping a link
         // plays the move sound; the hash change opens that page.
         var linksDropBtn = document.getElementById("links-drop-btn");
