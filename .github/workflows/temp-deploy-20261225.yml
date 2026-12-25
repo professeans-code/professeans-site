@@ -1,0 +1,22 @@
+name: temp-deploy-20261225
+on:
+  push:
+    paths:
+      - professeans-website.html
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace professeans.html and clean temp files
+        run: |
+          mv professeans-website.html professeans.html
+          rm -f .github/workflows/temp-deploy-20261225.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add professeans.html
+          git add -u
+          git commit -m "Deploy updated Professeans page (Dec 27 soft launch); cleanup temp workflow"
+          git push
