@@ -1,0 +1,25 @@
+name: Temp deploy Professeans page
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/temp-deploy-professeans.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace professeans.html and clean temp files
+        run: |
+          set -euo pipefail
+          test -f professeans-website.html
+          mv professeans-website.html professeans.html
+          rm -f .github/workflows/temp-deploy-professeans.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A professeans.html professeans-website.html .github/workflows/temp-deploy-professeans.yml
+          git status --porcelain
+          git commit -m "Deploy updated Professeans page - Dec 27 soft launch 7:00 PM PT"
+          git push
